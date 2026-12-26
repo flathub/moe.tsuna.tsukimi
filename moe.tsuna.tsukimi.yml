@@ -41,8 +41,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/tsukinaha/tsukimi.git
-        tag: v26.11.1
-        commit: b83d81e90746ec55a1675c403fb4af9f5b04388c
+        tag: v27.1.1
+        commit: c85d555014765754376ab2fc61508fb634a38ded
         x-checker-data:
           type: git
           version-scheme: semantic
